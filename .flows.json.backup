@@ -1,0 +1,467 @@
+[
+    {
+        "id": "de5fc0d4e3ad1b0e",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "75c9e58ea0a53055",
+        "type": "tab",
+        "label": "Flow 2",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "e1d1f8c9.2a7f48",
+        "type": "mqtt-broker",
+        "name": "Local Mosquitto",
+        "broker": "192.168.48.128",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": ""
+    },
+    {
+        "id": "9f3f8d9e.5d9a7",
+        "type": "ui_group",
+        "name": "Giám sát",
+        "tab": "cda7f4c0.6f1aa8",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "cda7f4c0.6f1aa8",
+        "type": "ui_tab",
+        "name": "Dashboard",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "caae2f3383d12928",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "group1",
+        "type": "ui_group",
+        "name": "Giám sát Nhiệt độ - Độ ẩm",
+        "tab": "tab1",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "tab1",
+        "type": "ui_tab",
+        "name": "Dashboard",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "ca5d7d3ab301189f",
+        "type": "ui_group",
+        "name": "Nhiệt độ",
+        "tab": "tab1",
+        "order": 1,
+        "disp": true,
+        "width": "3",
+        "collapse": false
+    },
+    {
+        "id": "8cd7a8aa017c54dd",
+        "type": "ui_group",
+        "name": "Độ ẩm",
+        "tab": "tab1",
+        "order": 2,
+        "disp": true,
+        "width": "3",
+        "collapse": false
+    },
+    {
+        "id": "380e62c5af7e1bc6",
+        "type": "ui_group",
+        "name": "Biểu đồ",
+        "tab": "tab1",
+        "order": 3,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "e557bfa19f33362e",
+        "type": "ui_group",
+        "name": "Giá trị hiện tại",
+        "tab": "tab1",
+        "order": 4,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "28a2d02db9ecb4f4",
+        "type": "ui_group",
+        "name": "Nhiệt độ",
+        "tab": "66ffed1849f94e33",
+        "order": 1,
+        "disp": true,
+        "width": "3",
+        "collapse": false
+    },
+    {
+        "id": "d1ec83dcb6a5a4de",
+        "type": "ui_group",
+        "name": "Độ ẩm",
+        "tab": "66ffed1849f94e33",
+        "order": 2,
+        "disp": true,
+        "width": "3",
+        "collapse": false
+    },
+    {
+        "id": "b439e14615d6d6ee",
+        "type": "ui_group",
+        "name": "Biểu đồ",
+        "tab": "66ffed1849f94e33",
+        "order": 3,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "66ffed1849f94e33",
+        "type": "ui_tab",
+        "name": "Dashboard",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "cd26906d59fa50a4",
+        "type": "ui_group",
+        "name": "Dashboard",
+        "tab": "tab1",
+        "order": 1,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "73d5565d5333cf10",
+        "type": "inject",
+        "z": "de5fc0d4e3ad1b0e",
+        "name": "Giả lập cảm biến",
+        "props": [],
+        "repeat": "1",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payloadType": "num",
+        "x": 210,
+        "y": 200,
+        "wires": [
+            [
+                "e1984fde4b81f182"
+            ]
+        ]
+    },
+    {
+        "id": "e1984fde4b81f182",
+        "type": "function",
+        "z": "de5fc0d4e3ad1b0e",
+        "name": "Tạo giá trị ngẫu nhiên",
+        "func": "msg.payload = (Math.random() * (5 - 0.1) + 0.1).toFixed(2);\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 430,
+        "y": 200,
+        "wires": [
+            [
+                "d99920c0970adcd6",
+                "9c72b22c0acb7a8a"
+            ]
+        ]
+    },
+    {
+        "id": "d99920c0970adcd6",
+        "type": "function",
+        "z": "de5fc0d4e3ad1b0e",
+        "name": "Tính tổng lưu lượng",
+        "func": "let total = flow.get('tong') || 0;\nlet value = parseFloat(msg.payload);\ntotal += value;\nflow.set('tong', total);\n\nreturn [{payload:value}, {payload: total}];",
+        "outputs": 2,
+        "noerr": 0,
+        "x": 660,
+        "y": 200,
+        "wires": [
+            [
+                "e5f11a7ee162b3fe"
+            ],
+            [
+                "2d72b7dcee0e483d"
+            ]
+        ]
+    },
+    {
+        "id": "e5f11a7ee162b3fe",
+        "type": "ui_gauge",
+        "z": "de5fc0d4e3ad1b0e",
+        "name": "Lưu lượng tức thời",
+        "group": "cd26906d59fa50a4",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Lưu lượng tức thời (lít/giây)",
+        "label": "l/s",
+        "format": "{{value}}",
+        "min": 0,
+        "max": 5,
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "x": 940,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "2d72b7dcee0e483d",
+        "type": "ui_text",
+        "z": "de5fc0d4e3ad1b0e",
+        "group": "cd26906d59fa50a4",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "Tổng lưu lượng",
+        "label": "Tổng lưu lượng (lít)",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "x": 940,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "9c72b22c0acb7a8a",
+        "type": "switch",
+        "z": "de5fc0d4e3ad1b0e",
+        "name": "Kiểm tra ngưỡng",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "gt",
+                "v": "4.0",
+                "vt": "num"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 660,
+        "y": 280,
+        "wires": [
+            [
+                "4970d7f0d1aa9843"
+            ]
+        ]
+    },
+    {
+        "id": "4970d7f0d1aa9843",
+        "type": "ui_text",
+        "z": "de5fc0d4e3ad1b0e",
+        "group": "cd26906d59fa50a4",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "name": "Cảnh báo",
+        "label": "⚠️ Cảnh báo",
+        "format": "Lưu lượng nước quá cao: {{msg.payload}} l/s",
+        "layout": "row-spread",
+        "x": 940,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "a1b2c3d4e5f6",
+        "type": "inject",
+        "z": "75c9e58ea0a53055",
+        "name": "Giả lập commit flow",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "Auto commit flow.json",
+        "payloadType": "str",
+        "x": 410,
+        "y": 200,
+        "wires": [
+            [
+                "b2c3d4e5f6a1"
+            ]
+        ]
+    },
+    {
+        "id": "b2c3d4e5f6a1",
+        "type": "exec",
+        "z": "75c9e58ea0a53055",
+        "command": "sh",
+        "addpay": true,
+        "append": "-c \"git add flows.json flows_cred.json && git commit -m 'Auto commit' && git push\"",
+        "useSpawn": "false",
+        "timer": "",
+        "oldrc": false,
+        "name": "Git commit & push",
+        "x": 660,
+        "y": 200,
+        "wires": [
+            [
+                "c3d4e5f6a1b2"
+            ],
+            [],
+            []
+        ]
+    },
+    {
+        "id": "c3d4e5f6a1b2",
+        "type": "debug",
+        "z": "75c9e58ea0a53055",
+        "name": "Kết quả CI/CD",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 910,
+        "y": 200,
+        "wires": []
+    }
+]
